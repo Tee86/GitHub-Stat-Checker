@@ -1,4 +1,4 @@
-
+r
 | Commits | Issues | Pull Requests | Forks & Stars |
 |---------|--------|---------------| ------------- |
 | ![GitHub commit activity](https://img.shields.io/github/commit-activity/t/TheCarBun/GitHub-Stat-Checker) | ![GitHub Issues or Pull Requests](https://img.shields.io/github/issues-raw/TheCarBun/GitHub-Stat-Checker?color=green) | ![GitHub Issues or Pull Requests](https://img.shields.io/github/issues-pr-raw/TheCarBun/GitHub-Stat-Checker?color=green)  | ![GitHub forks](https://img.shields.io/github/forks/TheCarBun/GitHub-Stat-Checker?style=for-the-badge) |
@@ -97,6 +97,15 @@ GitHub Contribution Tracker is a **Streamlit** web application that visualizes G
 1. Enter your **GitHub Username**.
 2. Provide a **GitHub Personal Access Token** (with `read:user` and `repo` scopes for GraphQL API access).
 3. View detailed stats, visualizations, and achievements based on your contribution data.
+
+### Control browser auto-open via server config 
+
+If you don't want your browser to automatically open the dashboard everytime you run `streamlit run app.py`, just add the following two lines to your `config.toml` in `.streamlit` folder:
+
+```
+[server]
+headless = true
+```
 
 ### How to Generate a GitHub Personal Access Token
 
